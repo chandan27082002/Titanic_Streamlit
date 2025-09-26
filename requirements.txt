@@ -1,0 +1,29 @@
+# Core
+pandas
+numpy
+matplotlib
+seaborn
+
+# ML
+scikit-learn
+
+# Data cleaning / visualization
+missingno
+
+# Notebook environment
+jupyterlab
+notebook
+
+# (Optional) Advanced models
+xgboost
+
+# (Optional) Hyperparameter tuning
+optuna
+
+# (Optional) Deployment
+streamlit
+flask
+streamlit
+pandas
+scikit-learn
+joblib
